@@ -1,0 +1,1079 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Andra-Maria Cămărășan — Psiholog clinician</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --cream: #faf7f2;
+      --ink: #1f2a33;
+      --muted: #526270;
+      --blue-soft: #d7ebf0;
+      --blue-deep: #2f6c8e;
+      --blue-deep-hover: #245774;
+      --peach-soft: #f6e0d2;
+      --peach-accent: #e5a988;
+      --lavender-soft: #e9ecf5;
+      --white: #ffffff;
+      --border: rgba(31, 42, 51, 0.08);
+      --radius-lg: 28px;
+      --radius-md: 20px;
+      --radius-sm: 14px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--cream);
+      color: var(--ink);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, .serif {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-weight: 600;
+      line-height: 1.18;
+      letter-spacing: -0.01em;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(1120px, 92%);
+      margin: 0 auto;
+    }
+
+    /* Header / Nav */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(250, 247, 242, 0.9);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 76px;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 600;
+      font-size: 15px;
+      letter-spacing: 0.01em;
+    }
+
+    .brand-icon {
+      width: 28px;
+      height: 28px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--blue-deep);
+    }
+
+    .nav-right {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+    }
+
+    nav.links {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    nav.links a:hover {
+      color: var(--ink);
+    }
+
+    .lang-toggle {
+      display: inline-flex;
+      background: rgba(47, 108, 142, 0.08);
+      border-radius: 999px;
+      padding: 3px;
+      border: 1px solid rgba(47, 108, 142, 0.14);
+    }
+
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 5px 11px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .lang-btn.active {
+      background: var(--white);
+      color: var(--blue-deep);
+      box-shadow: 0 2px 6px rgba(31, 42, 51, 0.08);
+    }
+
+    /* Hero */
+    .hero {
+      padding: 36px 0 48px;
+    }
+
+    .hero-card {
+      background: linear-gradient(125deg, #d7ebf0 0%, #eaf3f3 48%, #f8e3d6 100%);
+      border-radius: var(--radius-lg);
+      padding: 56px 56px;
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 48px;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-eyebrow {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: var(--blue-deep);
+      background: rgba(255, 255, 255, 0.65);
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 18px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.3rem, 4vw, 3.35rem);
+      color: var(--ink);
+      margin-bottom: 10px;
+    }
+
+    .hero-subtitle {
+      font-size: 16px;
+      font-weight: 500;
+      color: var(--blue-deep);
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 15.5px;
+      color: #364552;
+      margin-bottom: 14px;
+      max-width: 560px;
+    }
+
+    .hero-actions {
+      margin-top: 26px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      align-items: center;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 13px 26px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 500;
+      cursor: pointer;
+      border: none;
+      transition: transform 0.18s ease, background 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+    }
+
+    .btn-peach {
+      background: #e6a988;
+      color: #ffffff;
+      box-shadow: 0 8px 20px rgba(229, 169, 136, 0.35);
+    }
+
+    .btn-peach:hover {
+      background: #dc9873;
+    }
+
+    .btn-blue {
+      background: var(--blue-deep);
+      color: #ffffff;
+      box-shadow: 0 8px 20px rgba(47, 108, 142, 0.22);
+    }
+
+    .btn-blue:hover {
+      background: var(--blue-deep-hover);
+    }
+
+    .btn-ghost {
+      background: rgba(255, 255, 255, 0.65);
+      color: var(--ink);
+      border: 1px solid rgba(31, 42, 51, 0.08);
+    }
+
+    .btn-ghost:hover {
+      background: rgba(255, 255, 255, 0.92);
+    }
+
+    /* Clean borderless portrait */
+    .hero-photo-wrap {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .hero-photo {
+      width: 100%;
+      max-width: 340px;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      object-position: center top;
+      border-radius: 20px;
+      box-shadow: 0 18px 42px rgba(31, 42, 51, 0.12);
+      display: block;
+    }
+
+    /* Section base */
+    section.block {
+      padding: 46px 0;
+    }
+
+    .section-head {
+      margin-bottom: 28px;
+    }
+
+    .section-label {
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--blue-deep);
+      margin-bottom: 6px;
+      display: block;
+    }
+
+    .section-head h2 {
+      font-size: clamp(1.9rem, 3vw, 2.5rem);
+      color: var(--ink);
+    }
+
+    /* About grid */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 28px;
+      align-items: stretch;
+    }
+
+    .about-panel {
+      background: linear-gradient(155deg, #dceef2 0%, #f1f5f6 55%, #f7e4d7 100%);
+      border-radius: var(--radius-lg);
+      padding: 42px;
+    }
+
+    .about-panel p {
+      color: #364552;
+      font-size: 15.5px;
+      margin-bottom: 14px;
+    }
+
+    .about-panel p:last-child {
+      margin-bottom: 0;
+    }
+
+    .values-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 22px;
+    }
+
+    .pill {
+      font-size: 12.5px;
+      font-weight: 500;
+      color: var(--blue-deep);
+      background: rgba(255, 255, 255, 0.72);
+      padding: 6px 13px;
+      border-radius: 999px;
+    }
+
+    .credentials-panel {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 36px;
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+    }
+
+    .cred-group h3 {
+      font-size: 1.35rem;
+      margin-bottom: 12px;
+      color: var(--ink);
+    }
+
+    .cred-item {
+      padding-left: 14px;
+      border-left: 2px solid var(--peach-accent);
+      margin-bottom: 14px;
+    }
+
+    .cred-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .cred-item .date {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--blue-deep);
+      letter-spacing: 0.03em;
+    }
+
+    .cred-item .role {
+      font-size: 14.5px;
+      font-weight: 600;
+      color: var(--ink);
+      margin: 2px 0;
+    }
+
+    .cred-item .org {
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+
+    /* Services */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+    }
+
+    .service-card {
+      border-radius: var(--radius-lg);
+      padding: 38px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .service-blue {
+      background: linear-gradient(155deg, #d3e9f0 0%, #e4f1f5 100%);
+    }
+
+    .service-peach {
+      background: linear-gradient(155deg, #f8e2d4 0%, #faeae0 100%);
+    }
+
+    .service-card h3 {
+      font-size: 1.8rem;
+      margin-bottom: 12px;
+      color: var(--ink);
+    }
+
+    .service-card p {
+      font-size: 15px;
+      color: #364552;
+      margin-bottom: 16px;
+    }
+
+    .service-list {
+      list-style: none;
+      display: grid;
+      gap: 9px;
+      margin-bottom: 10px;
+    }
+
+    .service-list li {
+      font-size: 14px;
+      color: #30414e;
+      padding-left: 18px;
+      position: relative;
+    }
+
+    .service-list li::before {
+      content: "•";
+      position: absolute;
+      left: 4px;
+      color: var(--blue-deep);
+      font-weight: 700;
+    }
+
+    /* Process */
+    .process-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+      align-items: start;
+    }
+
+    .step-card {
+      border-radius: var(--radius-md);
+      padding: 32px;
+      position: relative;
+    }
+
+    .step-1 { background: #e1f0f4; }
+    .step-2 { background: #f8e4d8; margin-top: 24px; }
+    .step-3 { background: #e9ecf6; margin-top: 48px; }
+
+    .step-num {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--blue-deep);
+      background: rgba(255, 255, 255, 0.72);
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    .step-card h3 {
+      font-size: 1.55rem;
+      margin-bottom: 6px;
+    }
+
+    .step-meta {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--blue-deep);
+      margin-bottom: 14px;
+    }
+
+    .step-card p {
+      font-size: 14.2px;
+      color: #364552;
+    }
+
+    /* Contact */
+    .contact-card {
+      background: linear-gradient(125deg, #d7ebf0 0%, #eef4f4 50%, #f8e3d6 100%);
+      border-radius: var(--radius-lg);
+      padding: 48px;
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 42px;
+      align-items: start;
+    }
+
+    .contact-card h2 {
+      font-size: clamp(2rem, 3vw, 2.6rem);
+      margin-bottom: 12px;
+    }
+
+    .contact-card .lead {
+      font-size: 15px;
+      color: #364552;
+      margin-bottom: 24px;
+    }
+
+    .contact-pill {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background: rgba(255, 255, 255, 0.85);
+      border-radius: var(--radius-sm);
+      padding: 13px 16px;
+      margin-bottom: 12px;
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--ink);
+      transition: background 0.2s ease;
+    }
+
+    .contact-pill:hover {
+      background: #ffffff;
+    }
+
+    .contact-form {
+      display: grid;
+      gap: 14px;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    label {
+      display: block;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: #2f3e4a;
+      margin-bottom: 6px;
+    }
+
+    input, textarea {
+      width: 100%;
+      font-family: inherit;
+      font-size: 14px;
+      color: var(--ink);
+      background: rgba(255, 255, 255, 0.92);
+      border: 1px solid rgba(31, 42, 51, 0.1);
+      border-radius: 12px;
+      padding: 12px 14px;
+      outline: none;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    input:focus, textarea:focus {
+      border-color: var(--blue-deep);
+      box-shadow: 0 0 0 3px rgba(47, 108, 142, 0.14);
+    }
+
+    textarea {
+      min-height: 112px;
+      resize: vertical;
+    }
+
+    .checkbox-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 12.5px;
+      color: #3a4a57;
+    }
+
+    .checkbox-row input {
+      width: auto;
+      margin-top: 3px;
+    }
+
+    .form-status {
+      display: none;
+      padding: 12px 16px;
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.92);
+      color: var(--blue-deep);
+      font-size: 14px;
+      font-weight: 500;
+      border: 1px solid rgba(47, 108, 142, 0.2);
+    }
+
+    /* Footer */
+    footer {
+      padding: 34px 0 46px;
+      margin-top: 20px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .hero-card,
+      .about-grid,
+      .services-grid,
+      .process-grid,
+      .contact-card {
+        grid-template-columns: 1fr;
+      }
+      .hero-card {
+        padding: 34px 26px;
+        gap: 32px;
+      }
+      .hero-photo {
+        max-width: 280px;
+      }
+      .step-2, .step-3 {
+        margin-top: 0;
+      }
+      .contact-card {
+        padding: 32px 24px;
+      }
+      .form-row {
+        grid-template-columns: 1fr;
+      }
+      nav.links {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container nav-inner">
+      <a href="#acasa" class="brand">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+            <path d="M19 3v4M21 5h-4"/>
+          </svg>
+        </span>
+        <span>Andra-Maria Cămărășan</span>
+      </a>
+      <div class="nav-right">
+        <nav class="links">
+          <a href="#acasa" data-i18n="nav_home">Acasă</a>
+          <a href="#despre" data-i18n="nav_about">Despre mine</a>
+          <a href="#servicii" data-i18n="nav_services">Servicii</a>
+          <a href="#proces" data-i18n="nav_process">Cum decurge</a>
+          <a href="#contact" data-i18n="nav_contact">Contact</a>
+        </nav>
+        <div class="lang-toggle" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn active" id="btn-ro" onclick="setLang('ro')">RO</button>
+          <button type="button" class="lang-btn" id="btn-en" onclick="setLang('en')">EN</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="acasa" class="hero">
+      <div class="container">
+        <div class="hero-card">
+          <div>
+            <span class="hero-eyebrow" data-i18n="hero_eyebrow">Cluj-Napoca · Online &amp; Cabinet</span>
+            <h1>Andra-Maria Cămărășan</h1>
+            <div class="hero-subtitle" data-i18n="hero_subtitle">
+              Psiholog clinician care își desfășoară activitatea la Clinica PsyTech a Universității Babeș-Bolyai
+            </div>
+            <p data-i18n="hero_p1">
+              Bine ai venit! Sper ca acest spațiu să îți ofere mai multă claritate și încredere la începutul unui proces psihologic.
+            </p>
+            <p data-i18n="hero_p2">
+              Ofer un mediu sigur, confidențial și lipsit de judecată, în care explorăm împreună dificultățile emoționale, stresul academic sau profesional și pașii concreți pentru echilibrul și dezvoltarea ta personală.
+            </p>
+            <div class="hero-actions">
+              <a href="#contact" class="btn btn-peach" data-i18n="hero_cta">Programează o discuție →</a>
+              <a href="#despre" class="btn btn-ghost" data-i18n="hero_cta2">Despre mine</a>
+            </div>
+          </div>
+          <div class="hero-photo-wrap">
+            <img src="data:image/jpeg;base64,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" alt="Andra-Maria Cămărășan" class="hero-photo" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Credentials -->
+    <section id="despre" class="block">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-label" data-i18n="about_label">Profil profesional</span>
+          <h2 data-i18n="about_title">Despre mine</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-panel">
+            <p data-i18n="about_p1">
+              Bună! Sunt <strong>Andra-Maria Cămărășan</strong>, psiholog clinician care își desfășoară activitatea la <strong>Clinica PsyTech a Universității Babeș-Bolyai</strong> din Cluj-Napoca.
+            </p>
+            <p data-i18n="about_p2">
+              În practica mea, pun accent pe evaluări psihologice riguroase, ascultare reflexivă și sesiuni de coaching personalizate, sprijinind studenții și adulții să își înțeleagă mai bine dificultățile emoționale și să construiască strategii sănătoase de adaptare.
+            </p>
+            <p data-i18n="about_p3">
+              Urmez programul de master în <em>Tehnici psihologice pentru controlul comportamentului și dezvoltarea potențialului uman</em> în cadrul Facultății de Psihologie și Științe ale Educației (FPSE), Universitatea Babeș-Bolyai.
+            </p>
+            <div class="values-row">
+              <span class="pill" data-i18n="skill_1">Ascultare activă</span>
+              <span class="pill" data-i18n="skill_2">Empatie</span>
+              <span class="pill" data-i18n="skill_3">Adaptabilitate</span>
+              <span class="pill" data-i18n="skill_4">Atenție la detalii</span>
+              <span class="pill" data-i18n="skill_5">Comunicare clară</span>
+              <span class="pill" data-i18n="skill_6">Creativitate &amp; organizare</span>
+            </div>
+          </div>
+
+          <div class="credentials-panel">
+            <div class="cred-group">
+              <h3 data-i18n="exp_title">Experiență</h3>
+              <div class="cred-item">
+                <div class="date" data-i18n="exp1_date">Mar. 2025 – Prezent</div>
+                <div class="role" data-i18n="exp1_role">Psiholog clinician</div>
+                <div class="org" data-i18n="exp1_org">Clinica PsyTech — Universitatea Babeș-Bolyai, Cluj-Napoca</div>
+              </div>
+              <div class="cred-item">
+                <div class="date" data-i18n="exp2_date">Iul. 2024 – Sept. 2024</div>
+                <div class="role" data-i18n="exp2_role">HR Trainee</div>
+                <div class="org" data-i18n="exp2_org">Psihoselect, Cluj-Napoca</div>
+              </div>
+            </div>
+
+            <div class="cred-group">
+              <h3 data-i18n="edu_title">Educație</h3>
+              <div class="cred-item">
+                <div class="date" data-i18n="edu1_date">2024 – Prezent</div>
+                <div class="role" data-i18n="edu1_role">Masterat — Tehnici psihologice pentru controlul comportamentului și dezvoltarea potențialului uman</div>
+                <div class="org" data-i18n="edu1_org">FPSE, Universitatea Babeș-Bolyai, Cluj-Napoca</div>
+              </div>
+              <div class="cred-item">
+                <div class="date">2023</div>
+                <div class="role" data-i18n="edu2_role">Licență în Psihologie</div>
+                <div class="org" data-i18n="edu2_org">FPSE, Universitatea Babeș-Bolyai, Cluj-Napoca</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="servicii" class="block">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-label" data-i18n="serv_label">Cum te pot sprijini</span>
+          <h2 data-i18n="serv_title">Servicii oferite</h2>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card service-blue">
+            <div>
+              <h3 data-i18n="s1_title">Evaluare psihologică</h3>
+              <p data-i18n="s1_desc">
+                Evaluare clinică și screening psihologic online sau față în față, adaptate pentru clarificarea dificultăților emoționale și a nevoilor de sprijin.
+              </p>
+              <ul class="service-list">
+                <li data-i18n="s1_l1">Screening psihologic și evaluarea stării emoționale</li>
+                <li data-i18n="s1_l2">Evaluarea riscului suicidar (ideație suicidară)</li>
+                <li data-i18n="s1_l3">Întrebări țintite și ascultare reflexivă</li>
+                <li data-i18n="s1_l4">Rapoarte psihologice clare și recomandări</li>
+              </ul>
+            </div>
+            <div>
+              <a href="#contact" class="btn btn-blue" data-i18n="s_cta">Programează-te →</a>
+            </div>
+          </article>
+
+          <article class="service-card service-peach">
+            <div>
+              <h3 data-i18n="s2_title">Coaching &amp; dezvoltare personală</h3>
+              <p data-i18n="s2_desc">
+                Sesiuni individuale 1-la-1 orientate spre autocunoaștere, gestionarea stresului și atingerea obiectivelor personale, academice sau profesionale.
+              </p>
+              <ul class="service-list">
+                <li data-i18n="s2_l1">Sesiuni individuale de coaching pentru creștere personală</li>
+                <li data-i18n="s2_l2">Gestionarea stresului și a schimbărilor</li>
+                <li data-i18n="s2_l3">Clarificarea obiectivelor și a resurselor personale</li>
+                <li data-i18n="s2_l4">Sesiuni disponibile în română și engleză</li>
+              </ul>
+            </div>
+            <div>
+              <a href="#contact" class="btn btn-blue" data-i18n="s_cta">Programează-te →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process -->
+    <section id="proces" class="block">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-label" data-i18n="proc_label">Pași simpli</span>
+          <h2 data-i18n="proc_title">Cum decurge procesul</h2>
+        </div>
+
+        <div class="process-grid">
+          <div class="step-card step-1">
+            <span class="step-num">01</span>
+            <h3 data-i18n="p1_title">Prima discuție</h3>
+            <div class="step-meta" data-i18n="p1_meta">Online · Cunoaștere inițială</div>
+            <p data-i18n="p1_desc">
+              Ne cunoaștem într-un cadru relaxat, discutăm despre motivul pentru care ai apelat la servicii psihologice și stabilim împreună obiectivele și pașii următori.
+            </p>
+          </div>
+          <div class="step-card step-2">
+            <span class="step-num">02</span>
+            <h3 data-i18n="p2_title">Evaluare &amp; clarificare</h3>
+            <div class="step-meta" data-i18n="p2_meta">1–2 ședințe · În funcție de nevoi</div>
+            <p data-i18n="p2_desc">
+              Realizăm screeningul și evaluarea psihologică prin instrumente potrivite și discuții structurate. La cerere, procesul include un raport psihologic detaliat.
+            </p>
+          </div>
+          <div class="step-card step-3">
+            <span class="step-num">03</span>
+            <h3 data-i18n="p3_title">Sprijin &amp; evoluție</h3>
+            <div class="step-meta" data-i18n="p3_meta">Sesiuni 1-la-1 · Adaptate ritmului tău</div>
+            <p data-i18n="p3_desc">
+              Lucrăm colaborativ prin tehnici validate și sesiuni de coaching pentru a dezvolta strategii sănătoase, încredere și schimbări sustenabile în viața de zi cu zi.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="block">
+      <div class="container">
+        <div class="contact-card">
+          <div>
+            <h2 data-i18n="c_title">Îți răspund cu drag.</h2>
+            <p class="lead" data-i18n="c_lead">
+              Lasă-mi datele tale și mesajul tău, iar eu te voi contacta pentru a stabili o întâlnire.
+            </p>
+            <a href="mailto:andra.camarasan101@yahoo.com" class="contact-pill">
+              <span aria-hidden="true">✉</span>
+              <span>andra.camarasan101@yahoo.com</span>
+            </a>
+            <a href="tel:0787341549" class="contact-pill">
+              <span aria-hidden="true">☎</span>
+              <span>0787 341 549</span>
+            </a>
+            <div class="contact-pill">
+              <span aria-hidden="true">📍</span>
+              <span>Cluj-Napoca · România</span>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contactForm" onsubmit="handleSubmit(event)">
+            <div class="form-row">
+              <div>
+                <label for="name" data-i18n="f_name">Nume complet</label>
+                <input id="name" type="text" required placeholder="Andreea Popescu" />
+              </div>
+              <div>
+                <label for="phone" data-i18n="f_phone">Număr de telefon</label>
+                <input id="phone" type="tel" placeholder="07xx xxx xxx" />
+              </div>
+            </div>
+            <div>
+              <label for="email" data-i18n="f_email">Adresă de e-mail</label>
+              <input id="email" type="email" required placeholder="exemplu@email.com" />
+            </div>
+            <div>
+              <label for="message" data-i18n="f_msg">Mesaj</label>
+              <textarea id="message" required placeholder="Spune-mi cum te pot ajuta..."></textarea>
+            </div>
+            <label class="checkbox-row">
+              <input type="checkbox" required />
+              <span data-i18n="f_consent">Sunt de acord ca datele mele să fie folosite exclusiv pentru a primi un răspuns la această solicitare.</span>
+            </label>
+            <div>
+              <button type="submit" class="btn btn-blue" data-i18n="f_submit">Trimite mesajul →</button>
+            </div>
+            <div id="formStatus" class="form-status"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div><strong>Andra-Maria Cămărășan</strong> — <span data-i18n="foot_role">Psiholog clinician · Clinica PsyTech, UBB Cluj-Napoca</span></div>
+      <div>© 2026 Andra-Maria Cămărășan. <span data-i18n="foot_rights">Toate drepturile rezervate.</span></div>
+    </div>
+  </footer>
+
+  <script>
+    const translations = {
+      ro: {
+        nav_home: "Acasă",
+        nav_about: "Despre mine",
+        nav_services: "Servicii",
+        nav_process: "Cum decurge",
+        nav_contact: "Contact",
+        hero_eyebrow: "Cluj-Napoca · Online & Cabinet",
+        hero_subtitle: "Psiholog clinician care își desfășoară activitatea la Clinica PsyTech a Universității Babeș-Bolyai",
+        hero_p1: "Bine ai venit! Sper ca acest spațiu să îți ofere mai multă claritate și încredere la începutul unui proces psihologic.",
+        hero_p2: "Ofer un mediu sigur, confidențial și lipsit de judecată, în care explorăm împreună dificultățile emoționale, stresul academic sau profesional și pașii concreți pentru echilibrul și dezvoltarea ta personală.",
+        hero_cta: "Programează o discuție →",
+        hero_cta2: "Despre mine",
+        about_label: "Profil profesional",
+        about_title: "Despre mine",
+        about_p1: "Bună! Sunt <strong>Andra-Maria Cămărășan</strong>, psiholog clinician care își desfășoară activitatea la <strong>Clinica PsyTech a Universității Babeș-Bolyai</strong> din Cluj-Napoca.",
+        about_p2: "În practica mea, pun accent pe evaluări psihologice riguroase, ascultare reflexivă și sesiuni de coaching personalizate, sprijinind studenții și adulții să își înțeleagă mai bine dificultățile emoționale și să construiască strategii sănătoase de adaptare.",
+        about_p3: "Urmez programul de master în <em>Tehnici psihologice pentru controlul comportamentului și dezvoltarea potențialului uman</em> în cadrul Facultății de Psihologie și Științe ale Educației (FPSE), Universitatea Babeș-Bolyai.",
+        skill_1: "Ascultare activă",
+        skill_2: "Empatie",
+        skill_3: "Adaptabilitate",
+        skill_4: "Atenție la detalii",
+        skill_5: "Comunicare clară",
+        skill_6: "Creativitate & organizare",
+        exp_title: "Experiență",
+        exp1_date: "Mar. 2025 – Prezent",
+        exp1_role: "Psiholog clinician",
+        exp1_org: "Clinica PsyTech — Universitatea Babeș-Bolyai, Cluj-Napoca",
+        exp2_date: "Iul. 2024 – Sept. 2024",
+        exp2_role: "HR Trainee",
+        exp2_org: "Psihoselect, Cluj-Napoca",
+        edu_title: "Educație",
+        edu1_date: "2024 – Prezent",
+        edu1_role: "Masterat — Tehnici psihologice pentru controlul comportamentului și dezvoltarea potențialului uman",
+        edu1_org: "FPSE, Universitatea Babeș-Bolyai, Cluj-Napoca",
+        edu2_role: "Licență în Psihologie",
+        edu2_org: "FPSE, Universitatea Babeș-Bolyai, Cluj-Napoca",
+        serv_label: "Cum te pot sprijini",
+        serv_title: "Servicii oferite",
+        s1_title: "Evaluare psihologică",
+        s1_desc: "Evaluare clinică și screening psihologic online sau față în față, adaptate pentru clarificarea dificultăților emoționale și a nevoilor de sprijin.",
+        s1_l1: "Screening psihologic și evaluarea stării emoționale",
+        s1_l2: "Evaluarea riscului suicidar (ideație suicidară)",
+        s1_l3: "Întrebări țintite și ascultare reflexivă",
+        s1_l4: "Rapoarte psihologice clare și recomandări",
+        s2_title: "Coaching & dezvoltare personală",
+        s2_desc: "Sesiuni individuale 1-la-1 orientate spre autocunoaștere, gestionarea stresului și atingerea obiectivelor personale, academice sau profesionale.",
+        s2_l1: "Sesiuni individuale de coaching pentru creștere personală",
+        s2_l2: "Gestionarea stresului și a schimbărilor",
+        s2_l3: "Clarificarea obiectivelor și a resurselor personale",
+        s2_l4: "Sesiuni disponibile în română și engleză",
+        s_cta: "Programează-te →",
+        proc_label: "Pași simpli",
+        proc_title: "Cum decurge procesul",
+        p1_title: "Prima discuție",
+        p1_meta: "Online · Cunoaștere inițială",
+        p1_desc: "Ne cunoaștem într-un cadru relaxat, discutăm despre motivul pentru care ai apelat la servicii psihologice și stabilim împreună obiectivele și pașii următori.",
+        p2_title: "Evaluare & clarificare",
+        p2_meta: "1–2 ședințe · În funcție de nevoi",
+        p2_desc: "Realizăm screeningul și evaluarea psihologică prin instrumente potrivite și discuții structurate. La cerere, procesul include un raport psihologic detaliat.",
+        p3_title: "Sprijin & evoluție",
+        p3_meta: "Sesiuni 1-la-1 · Adaptate ritmului tău",
+        p3_desc: "Lucrăm colaborativ prin tehnici validate și sesiuni de coaching pentru a dezvolta strategii sănătoase, încredere și schimbări sustenabile în viața de zi cu zi.",
+        c_title: "Îți răspund cu drag.",
+        c_lead: "Lasă-mi datele tale și mesajul tău, iar eu te voi contacta pentru a stabili o întâlnire.",
+        f_name: "Nume complet",
+        f_phone: "Număr de telefon",
+        f_email: "Adresă de e-mail",
+        f_msg: "Mesaj",
+        f_consent: "Sunt de acord ca datele mele să fie folosite exclusiv pentru a primi un răspuns la această solicitare.",
+        f_submit: "Trimite mesajul →",
+        foot_role: "Psiholog clinician · Clinica PsyTech, UBB Cluj-Napoca",
+        foot_rights: "Toate drepturile rezervate.",
+        sent_msg: "Mulțumesc pentru mesaj! Aceasta este o previzualizare HTML — pentru a trimite direct un e-mail, scrie-mi la andra.camarasan101@yahoo.com."
+      },
+      en: {
+        nav_home: "Home",
+        nav_about: "About",
+        nav_services: "Services",
+        nav_process: "How it works",
+        nav_contact: "Contact",
+        hero_eyebrow: "Cluj-Napoca · Online & In-person",
+        hero_subtitle: "Clinical Psychologist practicing at the PsyTech Clinic of Babeș-Bolyai University",
+        hero_p1: "Welcome! I hope this space brings you more clarity and confidence as you take your first step into a psychological process.",
+        hero_p2: "I offer a safe, confidential, and non-judgmental environment where we explore emotional challenges, academic or work stress, and practical steps toward balance and personal growth.",
+        hero_cta: "Book a conversation →",
+        hero_cta2: "About me",
+        about_label: "Professional profile",
+        about_title: "About me",
+        about_p1: "Hi! I'm <strong>Andra-Maria Cămărășan</strong>, a clinical psychologist practicing at the <strong>PsyTech Clinic of Babeș-Bolyai University</strong> in Cluj-Napoca.",
+        about_p2: "In my practice, I focus on thorough psychological assessments, reflective listening, and personalized coaching sessions—supporting students and adults in understanding emotional challenges and building healthy coping strategies.",
+        about_p3: "I am currently pursuing a Master's degree in <em>Psychological techniques for behavior control and human potential development</em> at the Faculty of Psychology and Educational Sciences (FPSE), Babeș-Bolyai University.",
+        skill_1: "Active listening",
+        skill_2: "Empathy",
+        skill_3: "Adaptability",
+        skill_4: "Attention to detail",
+        skill_5: "Clear communication",
+        skill_6: "Creativity & organization",
+        exp_title: "Experience",
+        exp1_date: "Mar. 2025 – Present",
+        exp1_role: "Clinical Psychologist",
+        exp1_org: "PsyTech Clinic — Babeș-Bolyai University, Cluj-Napoca",
+        exp2_date: "Jul. 2024 – Sept. 2024",
+        exp2_role: "HR Trainee",
+        exp2_org: "Psihoselect, Cluj-Napoca",
+        edu_title: "Education",
+        edu1_date: "2024 – Present",
+        edu1_role: "Master's — Psychological techniques for behavior control and human potential development",
+        edu1_org: "FPSE, Babeș-Bolyai University, Cluj-Napoca",
+        edu2_role: "Bachelor's Degree in Psychology",
+        edu2_org: "FPSE, Babeș-Bolyai University, Cluj-Napoca",
+        serv_label: "How I can help",
+        serv_title: "Services",
+        s1_title: "Psychological assessment",
+        s1_desc: "Clinical evaluation and online or in-person psychological screening tailored to clarify emotional difficulties and support needs.",
+        s1_l1: "Psychological screening and emotional assessment",
+        s1_l2: "Suicide risk (suicidal ideation) evaluation",
+        s1_l3: "Targeted questioning and reflective listening",
+        s1_l4: "Clear psychological reports and recommendations",
+        s2_title: "Coaching & personal growth",
+        s2_desc: "One-on-one coaching sessions focused on self-awareness, stress management, and achieving personal, academic, or professional goals.",
+        s2_l1: "1-on-1 coaching sessions for personal growth",
+        s2_l2: "Managing stress and life transitions",
+        s2_l3: "Clarifying personal goals and strengths",
+        s2_l4: "Sessions available in Romanian and English",
+        s_cta: "Book now →",
+        proc_label: "Simple steps",
+        proc_title: "How the process works",
+        p1_title: "First conversation",
+        p1_meta: "Online · Initial meeting",
+        p1_desc: "We meet in a relaxed setting, discuss what brought you here, and agree together on your goals and next steps.",
+        p2_title: "Assessment & clarity",
+        p2_meta: "1–2 sessions · Based on needs",
+        p2_desc: "We conduct psychological screening and assessment using structured tools and interviews. Upon request, this includes a detailed psychological report.",
+        p3_title: "Support & growth",
+        p3_meta: "1-on-1 sessions · At your pace",
+        p3_desc: "We work collaboratively through evidence-informed techniques and coaching to build healthy strategies, confidence, and lasting change.",
+        c_title: "I'd love to hear from you.",
+        c_lead: "Leave your details and message below, and I'll get back to you to schedule a session.",
+        f_name: "Full name",
+        f_phone: "Phone number",
+        f_email: "Email address",
+        f_msg: "Message",
+        f_consent: "I agree that my details may be used solely to respond to this inquiry.",
+        f_submit: "Send message →",
+        foot_role: "Clinical Psychologist · PsyTech Clinic, UBB Cluj-Napoca",
+        foot_rights: "All rights reserved.",
+        sent_msg: "Thank you for your message! This is an HTML preview — to send an email directly, please reach out at andra.camarasan101@yahoo.com."
+      }
+    };
+
+    let currentLang = 'ro';
+
+    function setLang(lang) {
+      currentLang = lang;
+      document.documentElement.lang = lang;
+      document.getElementById('btn-ro').classList.toggle('active', lang === 'ro');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      const dict = translations[lang];
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[key]) {
+          el.innerHTML = dict[key];
+        }
+      });
+    }
+
+    function handleSubmit(e) {
+      e.preventDefault();
+      const status = document.getElementById('formStatus');
+      status.textContent = translations[currentLang].sent_msg;
+      status.style.display = 'block';
+      e.target.reset();
+    }
+  </script>
+</body>
+</html>
